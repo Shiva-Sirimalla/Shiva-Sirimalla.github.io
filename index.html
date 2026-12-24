@@ -1,319 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Shiva Sirimalla — Generative AI Engineer</title>
-  <meta name="description" content="Shiva Sirimalla, Generative AI Engineer in Hyderabad, India. AI agents, RAG pipelines and assistants." />
-  <link rel="stylesheet" href="styles.css" />
-  <script>
-    (function () {
-      var saved = null;
-      try { saved = localStorage.getItem("theme"); } catch (e) {}
-      if (saved === "light" || saved === "dark") {
-        document.documentElement.setAttribute("data-theme", saved);
-      }
-    })();
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shiva Sirimalla | Generative AI Engineer</title>
+<meta name="description" content="Shiva Sirimalla, Generative AI Engineer in Hyderabad. AI agents and RAG pipelines.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="liquid" aria-hidden="true">
-    <span class="blob b1"></span>
-    <span class="blob b2"></span>
-    <span class="blob b3"></span>
-    <span class="blob b4"></span>
-    <span class="sheen"></span>
+<nav class="dock glass">
+  <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  <button id="theme" type="button" aria-label="Switch color mode">◐</button>
+</nav>
+<main>
+<header class="hero">
+  <p class="status glass">Open to Generative AI and ML engineer roles</p>
+  <h1>Shiva<br><span>Sirimalla</span></h1>
+  <p class="lede">Generative AI Engineer in Hyderabad. I build agents and assistants that read documents, screen resumes and automate everyday work.</p>
+  <a class="btn solid" href="#projects">See my projects</a>
+  <a class="btn glass" href="https://github.com/Shiva-Sirimalla">GitHub</a>
+  <a class="btn glass" href="https://www.linkedin.com/in/shiva-sirimalla">LinkedIn</a>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="card glass wide">
+    <h3>AI Resume Screening Agent</h3>
+    <p>Ranks candidates from batches of PDF or DOCX resumes.</p>
+    <ol class="flow"><li>Upload resumes</li><li>Semantic search</li><li>Skill matching</li><li>LLM evaluation</li><li>CSV or JSON</li></ol>
+    <small>Python, FAISS, Groq, Streamlit</small>
+    <a href="https://github.com/Shiva-Sirimalla/Ai-resume-screening-agent">View resume agent code →</a>
+  </article>
+  <div class="pair">
+    <article class="card glass">
+      <h3>AI Document Intelligence Assistant</h3>
+      <p>Upload PDFs, search them, ask questions and summarize with RAG.</p>
+      <small>Python, Transformers, FAISS, LangChain, Streamlit</small>
+      <a href="https://github.com/Shiva-Sirimalla/AI-Document-Intelligence-Assistant">View document assistant code →</a>
+    </article>
+    <article class="card glass">
+      <h3>Smart Attendance Agent</h3>
+      <p>Teachers mark attendance, students view records and admins export reports.</p>
+      <small>TypeScript, React, Express, Prisma, JWT, Streamlit</small>
+      <a href="https://github.com/Shiva-Sirimalla/Smart-Attendance-Agent">View attendance code →</a>
+    </article>
   </div>
+  <p class="more">Also on <a href="https://github.com/Shiva-Sirimalla">my GitHub</a>: AI SharePoint Agent, AI Software Development Agent and AI Medical Assistant.</p>
+</section>
 
-  <header class="bar">
-    <a class="brand" href="#top">
-      <span class="mark" aria-hidden="true">SS</span>
-      <span class="brand-name">Shiva Sirimalla</span>
-    </a>
+<section id="experience">
+  <h2>Experience</h2>
+  <article class="card glass">
+    <h3>Intern, LNTEKS</h3>
+    <small>October 2025 to March 2026</small>
+    <ul><li>Built LLM agents and multi-agent workflows for research, summarization and task automation.</li><li>Designed RAG pipelines with FAISS.</li><li>Evaluated model outputs to reduce hallucination.</li></ul>
+  </article>
+</section>
 
-    <nav id="nav" class="nav">
-      <a href="#top">Home</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="pair">
+    <div class="card glass"><h3>AI and ML</h3><p>LangChain, Hugging Face, OpenAI, PyTorch, TensorFlow</p></div>
+    <div class="card glass"><h3>Languages</h3><p>Python, JavaScript, SQL</p></div>
+    <div class="card glass"><h3>Backend and data</h3><p>FastAPI, Flask, Node.js, PostgreSQL, MongoDB, Pinecone, ChromaDB</p></div>
+    <div class="card glass"><h3>Tools</h3><p>Git, Docker, AWS, Linux</p></div>
+  </div>
+</section>
 
-    <div class="bar-actions">
-      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch color mode">
-        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
-        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
-      </button>
-      <button id="menu-btn" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
+<section class="pair">
+  <div class="card glass"><h2>Certifications</h2><p>Oracle Cloud Infrastructure Certified AI Foundations Associate</p><p>Artificial Intelligence Fundamentals</p></div>
+  <div class="card glass"><h2>Education</h2><p>Master of Computer Applications, Osmania University, 2021 to 2023</p><p>Bachelor’s degree in Computer Science, Satavahana University, 2021</p></div>
+</section>
 
-  <main id="top">
-    <section class="glass hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Hi There, I'm</p>
-        <h1>Shiva Sirimalla</h1>
-        <p class="role">a <span id="typed" class="typed">Generative AI Engineer</span><span class="caret" aria-hidden="true"></span></p>
-        <p class="place">I'm from Hyderabad, India</p>
-        <p class="lede">
-          I build AI agents and assistants that read documents, screen resumes and
-          automate everyday work.
-        </p>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/Shiva-Sirimalla" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
-            GitHub
-          </a>
-          <a class="btn" href="https://www.linkedin.com/in/shiva-sirimalla" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05A4.2 4.2 0 0 1 17.5 8.7c3 0 3.5 1.96 3.5 4.5V21h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V21H10V9Z"/></svg>
-            LinkedIn
-          </a>
-        </div>
-        <p class="goal">Looking for Generative AI and ML engineer roles.</p>
-      </div>
-
-      <aside class="hero-side">
-        <div class="mini">
-          <span class="mini-label">Based in</span>
-          <strong>Hyderabad, India</strong>
-        </div>
-        <div class="mini">
-          <span class="mini-label">Role</span>
-          <strong>Generative AI Engineer</strong>
-        </div>
-        <div class="mini">
-          <span class="mini-label">Status</span>
-          <strong>Open to roles</strong>
-        </div>
-        <div class="orb" aria-hidden="true"></div>
-      </aside>
-    </section>
-
-    <section id="experience" class="glass panel">
-      <p class="tag">Experience</p>
-      <h2>Where I worked</h2>
-      <article class="row">
-        <div class="row-head">
-          <h3>Intern — LNTEKS</h3>
-          <p class="period">October 2025 – March 2026</p>
-        </div>
-        <ul class="ticks">
-          <li>Built LLM agents and multi-agent workflows for research, summarization and task automation.</li>
-          <li>Designed RAG pipelines with FAISS.</li>
-          <li>Evaluated model outputs to reduce hallucination.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section id="projects" class="glass panel">
-      <p class="tag">Projects</p>
-      <h2>Things I built</h2>
-
-      <div class="projects">
-        <article class="proj">
-          <div class="proj-art art-1" aria-hidden="true"><span>AI</span></div>
-          <div class="proj-body">
-            <h3>AI Resume Screening Agent</h3>
-            <p>
-              Ranks candidates with semantic search, skill matching and LLM
-              evaluation. Supports batch PDF and DOCX upload, and CSV or JSON export.
-            </p>
-            <p class="tech">Python · FAISS · Groq · Streamlit</p>
-            <a class="btn btn-small" href="https://github.com/Shiva-Sirimalla/Ai-resume-screening-agent" target="_blank" rel="noopener">Code</a>
-          </div>
-        </article>
-
-        <article class="proj">
-          <div class="proj-art art-2" aria-hidden="true"><span>DI</span></div>
-          <div class="proj-body">
-            <h3>AI Document Intelligence Assistant</h3>
-            <p>Upload PDFs, search them, ask questions and summarize with RAG.</p>
-            <p class="tech">Python · Transformers · FAISS · LangChain · Streamlit</p>
-            <a class="btn btn-small" href="https://github.com/Shiva-Sirimalla/AI-Document-Intelligence-Assistant" target="_blank" rel="noopener">Code</a>
-          </div>
-        </article>
-
-        <article class="proj">
-          <div class="proj-art art-3" aria-hidden="true"><span>SA</span></div>
-          <div class="proj-body">
-            <h3>Smart Attendance Agent</h3>
-            <p>Teachers mark attendance, students view records, and admins export reports.</p>
-            <p class="tech">TypeScript · React · Express · Prisma · JWT · Streamlit</p>
-            <a class="btn btn-small" href="https://github.com/Shiva-Sirimalla/Smart-Attendance-Agent" target="_blank" rel="noopener">Code</a>
-          </div>
-        </article>
-
-        <article class="proj proj-note">
-          <h3>Other projects</h3>
-          <p>
-            AI SharePoint Agent, AI Software Development Agent and AI Medical
-            Assistant — all on
-            <a href="https://github.com/Shiva-Sirimalla" target="_blank" rel="noopener">my GitHub</a>.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="glass panel">
-      <p class="tag">Skills</p>
-      <h2>What I work with</h2>
-      <ul class="chips">
-        <li>Python</li>
-        <li>JavaScript</li>
-        <li>SQL</li>
-        <li>LangChain</li>
-        <li>Hugging Face</li>
-        <li>OpenAI</li>
-        <li>PyTorch</li>
-        <li>TensorFlow</li>
-        <li>FastAPI</li>
-        <li>Flask</li>
-        <li>Node.js</li>
-        <li>PostgreSQL</li>
-        <li>MongoDB</li>
-        <li>Pinecone</li>
-        <li>ChromaDB</li>
-        <li>Git</li>
-        <li>Docker</li>
-        <li>AWS</li>
-        <li>Linux</li>
-      </ul>
-    </section>
-
-    <section id="certifications" class="glass panel">
-      <p class="tag">Certifications</p>
-      <h2>Certified in</h2>
-      <ul class="tiles">
-        <li>
-          <span class="tile-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5 7 22l5-2.5L17 22l-1.5-8.5"/></svg>
-          </span>
-          Oracle Cloud Infrastructure Certified AI Foundations Associate
-        </li>
-        <li>
-          <span class="tile-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5 7 22l5-2.5L17 22l-1.5-8.5"/></svg>
-          </span>
-          Artificial Intelligence Fundamentals
-        </li>
-      </ul>
-    </section>
-
-    <section id="education" class="glass panel">
-      <p class="tag">Education</p>
-      <h2>Where I studied</h2>
-      <div class="edu">
-        <article class="row">
-          <div class="row-head">
-            <h3>Master of Computer Applications — Osmania University</h3>
-            <p class="period">2021 – 2023</p>
-          </div>
-        </article>
-        <article class="row">
-          <div class="row-head">
-            <h3>Bachelor's degree in Computer Science — Satavahana University</h3>
-            <p class="period">2021</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="glass panel contact">
-      <div>
-        <p class="tag">Contact</p>
-        <h2>Just say Hi</h2>
-        <p class="contact-text">
-          I am open to Generative AI and ML engineer roles. Let's get in touch
-          and build something good together.
-        </p>
-        <p class="mail">
-          <a href="mailto:shivasirimalla19@gmail.com">shivasirimalla19@gmail.com</a>
-        </p>
-      </div>
-      <div class="links">
-        <a class="link-row" href="mailto:shivasirimalla19@gmail.com">
-          <span class="link-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
-          </span>
-          <span><small>Mail</small>shivasirimalla19@gmail.com</span>
-        </a>
-        <a class="link-row" href="https://www.linkedin.com/in/shiva-sirimalla" target="_blank" rel="noopener">
-          <span class="link-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05A4.2 4.2 0 0 1 17.5 8.7c3 0 3.5 1.96 3.5 4.5V21h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V21H10V9Z"/></svg>
-          </span>
-          <span><small>LinkedIn</small>shiva-sirimalla</span>
-        </a>
-        <a class="link-row" href="https://github.com/Shiva-Sirimalla" target="_blank" rel="noopener">
-          <span class="link-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" class="fill"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
-          </span>
-          <span><small>GitHub</small>Shiva-Sirimalla</span>
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>© <span id="year">2026</span> Shiva Sirimalla · Hyderabad, India</p>
-  </footer>
-
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var toggle = document.getElementById("theme-toggle");
-      var media = window.matchMedia("(prefers-color-scheme: dark)");
-
-      function current() {
-        return root.getAttribute("data-theme") || (media.matches ? "dark" : "light");
-      }
-
-      function label(mode) {
-        toggle.setAttribute("aria-label", mode === "dark" ? "Switch to light mode" : "Switch to dark mode");
-      }
-
-      label(current());
-      toggle.addEventListener("click", function () {
-        var mode = root.getAttribute("data-theme") || (media.matches ? "dark" : "light");
-        var next = mode === "dark" ? "light" : "dark";
-        root.setAttribute("data-theme", next);
-        label(next);
-        try { localStorage.setItem("theme", next); } catch (e) {}
-      });
-
-      var nav = document.querySelector(".bar");
-      var menuBtn = document.getElementById("menu-btn");
-      menuBtn.addEventListener("click", function () {
-        var open = nav.classList.toggle("open");
-        menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      });
-      document.querySelectorAll("#nav a").forEach(function (link) {
-        link.addEventListener("click", function () {
-          nav.classList.remove("open");
-          menuBtn.setAttribute("aria-expanded", "false");
-        });
-      });
-
-      var typed = document.getElementById("typed");
-      var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      if (typed && !reduced) {
-        var full = "Generative AI Engineer";
-        var start = null;
-        var type = function (time) {
-          if (!start) start = time;
-          var step = Math.min(full.length, Math.floor((time - start) / 70));
-          typed.textContent = full.slice(0, step);
-          if (step < full.length) window.requestAnimationFrame(type);
-        };
-        typed.textContent = "";
-        window.requestAnimationFrame(type);
-      }
-
-      document.getElementById("year").textContent = new Date().getFullYear();
-    })();
-  </script>
+<section id="contact" class="card glass contact">
+  <h2>Let’s build an agent together</h2>
+  <a class="btn solid" href="mailto:shivasirimalla19@gmail.com">shivasirimalla19@gmail.com</a>
+</section>
+</main>
+<footer>© 2026 Shiva Sirimalla</footer>
+<script>
+var root = document.documentElement;
+document.getElementById("theme").onclick = function () {
+  var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = dark ? "light" : "dark";
+};
+document.querySelectorAll(".card").forEach(function (card) {
+  card.addEventListener("pointermove", function (e) {
+    var box = card.getBoundingClientRect();
+    card.style.setProperty("--x", e.clientX - box.left + "px");
+    card.style.setProperty("--y", e.clientY - box.top + "px");
+  });
+});
+</script>
 </body>
 </html>
